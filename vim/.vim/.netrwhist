@@ -1,0 +1,9 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhist_cnt =7
+let g:netrw_dirhist_1='/drives/C/Users/nguye/Desktop/proj_lib/First_env'
+let g:netrw_dirhist_2='/home/mobaxterm'
+let g:netrw_dirhist_3='/home/mobaxterm/.vim'
+let g:netrw_dirhist_4='/home/mobaxterm'
+let g:netrw_dirhist_5='/drives/C/Users/nguye/Desktop/proj_lib/memory_model/verif/sequence'
+let g:netrw_dirhist_6='/drives/C/Users/nguye/Desktop/proj_lib/memory_model/verif'
+let g:netrw_dirhist_7='/drives/C/Users/nguye/Desktop/proj_lib/memory_model/verif/sv'
